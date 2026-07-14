@@ -72,6 +72,12 @@ This project helped me understand:
 - Express.js routing
 - Building interactive web applications
 
+  ## 🤝 Contributing
+
+Contributions, issues, and feature requests are welcome.
+
+If you would like to improve this project, feel free to fork the repository, create a new branch, and submit a pull request.
+
 ## 📜 License
 
 This project is licensed under the MIT License.
