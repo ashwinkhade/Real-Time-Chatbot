@@ -72,7 +72,7 @@ This project helped me understand:
 - Express.js routing
 - Building interactive web applications
 
-  ## 🤝 Contributing
+## 🤝 Contributing
 
 Contributions, issues, and feature requests are welcome.
 
